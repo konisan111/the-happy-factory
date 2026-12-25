@@ -17,7 +17,7 @@ class YouTube:
         channel = self._find_channel(link)
         statistics = channel["statistics"]
         uploads = channel["contentDetails"]["relatedPlaylists"]["uploads"]
-        likes, comments = self._count_reactions(uploads)
+        likes, comments = self._count_reactions(uploads) if int(statistics["videoCount"]) else (0, 0)
 
         return {
             "comments": comments,
