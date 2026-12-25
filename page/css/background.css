@@ -1,0 +1,83 @@
+.aura {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.aura i {
+  position: absolute;
+  width: 60vmax;
+  height: 60vmax;
+  border-radius: 50%;
+  filter: blur(90px);
+  opacity: .28;
+  animation: drift 22s ease-in-out infinite alternate;
+}
+
+.aura i:nth-child(1) {
+  top: -20vmax;
+  left: -20vmax;
+  background: #3f5c8c;
+}
+
+.aura i:nth-child(2) {
+  top: 10vh;
+  right: -25vmax;
+  background: #566074;
+  animation-delay: -8s;
+}
+
+.aura i:nth-child(3) {
+  bottom: -35vmax;
+  left: 20vw;
+  background: #3d3858;
+  animation-delay: -15s;
+}
+
+@keyframes drift {
+  to {
+    transform: translate(8vmax, 6vmax) scale(1.15);
+  }
+}
+
+.edges {
+  --peek: clamp(28px, calc((100vw - 1140px) / 2 + 14px), 150px);
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.cog {
+  position: absolute;
+  filter: drop-shadow(0 14px 18px rgba(0, 0, 0, .65));
+}
+
+.cog path {
+  fill: #4a5262;
+  stroke: none;
+}
+
+.rot {
+  transform-origin: 100px 100px;
+  animation: turn linear infinite;
+}
+
+@keyframes turn {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (max-width: 780px) {
+  .edges {
+    --peek: 22px;
+  }
+
+  .cog {
+    opacity: .55;
+  }
+}

@@ -1,0 +1,160 @@
+nav {
+  position: relative;
+  z-index: 5;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-top: 16px;
+  padding: 10px 12px 10px 16px;
+  border-radius: 18px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 18px;
+  font-weight: 800;
+  letter-spacing: -.02em;
+}
+
+.logo svg {
+  display: block;
+  flex: none;
+  width: 56px;
+  height: 56px;
+}
+
+.logo > span {
+  display: block;
+  font-size: 1.12em;
+  line-height: 1;
+  white-space: nowrap;
+  transform: translateY(-.06em);
+}
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin-left: auto;
+}
+
+.links a {
+  padding: 9px 14px;
+  border-radius: 10px;
+  color: var(--mute);
+  font-size: 15px;
+  font-weight: 600;
+  transition: color .2s, background .2s;
+}
+
+.links a:hover {
+  color: var(--fg);
+  background: rgba(255, 255, 255, .08);
+}
+
+.tools {
+  display: flex;
+  gap: 6px;
+}
+
+.tools button,
+.burger {
+  width: 44px;
+  height: 44px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--glass);
+  cursor: pointer;
+}
+
+.tools button {
+  color: var(--fg);
+  font: 800 13px 'Manrope', system-ui, sans-serif;
+}
+
+.burger {
+  display: none;
+  padding: 11px;
+  color: #f0f3f8;
+}
+
+.burger i {
+  display: block;
+  height: 2px;
+  margin: 3px 0;
+  border-radius: 2px;
+  background: var(--fg);
+  transition: transform .25s, opacity .2s;
+}
+
+nav.open .burger i:nth-child(1) {
+  transform: translateY(5px) rotate(45deg);
+}
+
+nav.open .burger i:nth-child(2) {
+  opacity: 0;
+}
+
+nav.open .burger i:nth-child(3) {
+  transform: translateY(-5px) rotate(-45deg);
+}
+
+@media (max-width: 780px) {
+  nav {
+    gap: 8px;
+    padding-inline: 10px;
+  }
+
+  .logo {
+    gap: 6px;
+    font-size: 14px;
+  }
+
+  .logo svg {
+    width: 36px;
+    height: 36px;
+  }
+
+  .tools button,
+  .burger {
+    width: 36px;
+    height: 36px;
+  }
+
+  .burger {
+    display: block;
+    order: 1;
+    margin-left: auto;
+    padding: 8px;
+  }
+
+  .tools {
+    order: 2;
+  }
+
+  .links {
+    display: none;
+    order: 3;
+    flex-direction: column;
+    width: 100%;
+    margin-left: 0;
+    padding-top: 8px;
+    border-top: 1px solid var(--line);
+  }
+
+  nav.open .links {
+    display: flex;
+  }
+}
+
+#music[hidden] {
+  display: none;
+}
+
+#music[aria-pressed="true"] {
+  color: #ffd23f;
+}

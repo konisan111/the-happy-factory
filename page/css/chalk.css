@@ -1,0 +1,101 @@
+.chalk {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #eef1f6;
+  font: 700 26px/1.1 'Caveat', cursive;
+  white-space: nowrap;
+  transform: rotate(-3deg);
+  -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.75' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -3.2 2.4'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.75' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -3.2 2.4'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+.chalk.yellow {
+  color: #ffe27a;
+}
+
+.chalk.pink {
+  color: #ffb3c1;
+}
+
+.chalk.blue {
+  color: #a9dcff;
+}
+
+.chalk svg {
+  flex: none;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.chalk .doodle {
+  width: 60px;
+  height: 60px;
+}
+
+.chalk .arrow {
+  width: 52px;
+  height: 42px;
+}
+
+.head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 32px;
+}
+
+.row .hero-note {
+  align-self: center;
+}
+
+.hero-heart {
+  width: fit-content;
+  margin: 14px 0 0 24px;
+}
+
+.hero .hero-heart + p {
+  margin-top: 14px;
+}
+
+.smile-note,
+.drain-note {
+  position: absolute;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.smile-note {
+  top: 14px;
+  left: 46%;
+  align-items: flex-start;
+}
+
+.chalk.smile-note .arrow {
+  margin-top: 14px;
+  height: 56px;
+}
+
+.drain-note {
+  top: 408px;
+  right: calc(min(110px, 25%) + 34px);
+}
+
+@media (max-width: 640px) {
+  .chalk {
+    font-size: 21px;
+  }
+
+  .chalk .doodle {
+    width: 46px;
+    height: 46px;
+  }
+
+  .smile-note {
+    left: auto;
+    right: 4px;
+  }
+}

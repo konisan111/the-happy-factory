@@ -1,0 +1,102 @@
+.belt {
+  position: relative;
+  margin: 24px 28px 0;
+}
+
+.belt .line {
+  height: 190px;
+  overflow: hidden;
+  margin: 0;
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  background: none;
+  box-shadow: none;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+
+#belt {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.side {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 50vw;
+}
+
+.side.l {
+  right: 100%;
+}
+
+.side.r {
+  left: 100%;
+}
+
+.side i {
+  position: absolute;
+  top: calc(50% - 15px);
+  left: 0;
+  right: 0;
+  height: 30px;
+  overflow: hidden;
+  border-block: 2px solid rgba(225, 238, 255, .6);
+  background: rgba(200, 225, 255, .08);
+}
+
+.side i::before {
+  content: "";
+  position: absolute;
+  inset: 3px 0;
+  background:
+    radial-gradient(circle at 18px 7px, transparent 2px, rgba(255, 250, 225, .85) 3px, transparent 4px),
+    radial-gradient(circle at 56px 15px, rgba(255, 250, 225, .8) 2px, transparent 3px),
+    radial-gradient(circle at 88px 9px, transparent 3px, rgba(255, 250, 225, .75) 4px, transparent 5px),
+    radial-gradient(circle at 116px 17px, rgba(255, 250, 225, .7) 1.5px, transparent 2.5px),
+    linear-gradient(#ffb71c, #d67006);
+  background-size: 130px 100%;
+  animation: run 2.2s linear infinite;
+}
+
+.side i::after {
+  content: "";
+  position: absolute;
+  top: 3px;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: rgba(255, 255, 255, .28);
+}
+
+.side::after {
+  content: "";
+  position: absolute;
+  top: calc(50% - 20px);
+  width: 12px;
+  height: 40px;
+  border-radius: 4px;
+  background: #8b95a6;
+}
+
+.side.l::after {
+  right: -1px;
+}
+
+.side.r::after {
+  left: -1px;
+}
+
+.side.feed {
+  bottom: auto;
+  height: 64px;
+  pointer-events: none;
+}
+
+@keyframes run {
+  to {
+    background-position: 130px 0;
+  }
+}

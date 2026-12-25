@@ -1,0 +1,119 @@
+.btn,
+.tools button,
+.burger {
+  position: relative;
+  background-origin: border-box !important;
+  box-shadow:
+    inset 0 0 0 3px rgba(255, 255, 255, .07),
+    inset 0 -5px 8px rgba(160, 190, 230, .18),
+    0 6px 18px rgba(0, 0, 0, .35);
+}
+
+.btn {
+  display: inline-block;
+  overflow: hidden;
+  padding: 11px 22px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  color: #f0f3f8;
+  background: var(--glass);
+  font-size: 15px;
+  font-weight: 600;
+  transition: border-color .25s, transform .25s;
+}
+
+.btn:hover {
+  transform: translateY(-1px);
+  border-color: rgba(255, 255, 255, .4);
+}
+
+.btn.metal {
+  color: #0b0d11;
+  background: linear-gradient(180deg, #fff, #c3ccda 45%, #9aa4b5 55%, #e3e8f0);
+  border: 1.5px solid transparent;
+}
+
+.btn::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  height: 28%;
+  border-radius: 8px;
+  pointer-events: none;
+  background: linear-gradient(110deg, transparent 35%, rgba(255, 255, 255, .55) 50%, transparent 65%);
+  transform: translateX(-120%);
+  transition: transform .7s;
+}
+
+.btn:hover::after {
+  inset: 3px 8px auto;
+  background: linear-gradient(rgba(255, 255, 255, .5), rgba(255, 255, 255, .04));
+  transform: translateX(120%);
+  transition: none;
+}
+
+.tools button::after,
+.burger::after {
+  content: "";
+  position: absolute;
+  inset: 3px 8px auto;
+  height: 28%;
+  border-radius: 8px;
+  pointer-events: none;
+  background: linear-gradient(rgba(255, 255, 255, .5), rgba(255, 255, 255, .04));
+}
+
+.btn.subscribe {
+  color: #fff;
+  border-color: #ff8b8b;
+  background: linear-gradient(180deg, #ff6b6b, #e31b23 55%, #b40d16);
+  box-shadow: inset 0 -5px 8px rgba(90, 0, 0, .4), 0 6px 18px rgba(230, 30, 40, .3);
+}
+
+.btn.subscribe:hover {
+  border-color: rgba(255, 255, 255, .4);
+}
+
+.btn.subscribe::after {
+  background: linear-gradient(rgba(255, 255, 255, .35), rgba(255, 255, 255, 0));
+}
+
+#channels .btn.metal,
+#contact .btn.metal {
+  isolation: isolate;
+  color: #1d1503;
+  background: linear-gradient(180deg, #ffe58a, #ffd23f 55%, #f0b51c);
+  border: 1.5px solid rgba(255, 255, 255, .65);
+  box-shadow:
+    inset 0 0 0 3px rgba(255, 255, 255, .14),
+    inset 0 -5px 8px rgba(150, 70, 0, .35),
+    0 6px 18px rgba(255, 170, 20, .25);
+}
+
+.btn.metal:is(#channels *, #contact *)::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background:
+    radial-gradient(circle at 10px 30px, transparent 1.5px, rgba(255, 252, 235, .9) 2.5px, transparent 3.5px),
+    radial-gradient(circle at 34px 12px, rgba(255, 252, 235, .85) 1.5px, transparent 2.5px),
+    radial-gradient(circle at 52px 36px, transparent 2.5px, rgba(255, 252, 235, .8) 3.5px, transparent 4.5px);
+  background-size: 64px 44px;
+  animation: fizz 2.6s linear infinite;
+}
+
+.btn.metal:is(#channels *, #contact *)::after {
+  inset: 3px 10px auto;
+  height: 28%;
+  border-radius: 8px;
+  background: linear-gradient(rgba(255, 255, 255, .75), rgba(255, 255, 255, .08));
+  transform: none;
+  transition: none;
+}
+
+@keyframes fizz {
+  to {
+    background-position: 0 -44px;
+  }
+}

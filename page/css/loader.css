@@ -1,0 +1,67 @@
+.loader {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: grid;
+  place-items: center;
+  background: var(--bg);
+  transition: opacity .5s ease, visibility .5s;
+}
+
+.loader.done {
+  opacity: 0;
+  visibility: hidden;
+}
+
+html:has(.loader:not(.done)) {
+  overflow: hidden;
+}
+
+.lmark {
+  position: relative;
+}
+
+.llogo {
+  display: flex;
+  align-items: center;
+  gap: clamp(10px, 2.5vw, 18px);
+  font-size: clamp(22px, 6vw, 40px);
+  font-weight: 800;
+  line-height: 1.4;
+  letter-spacing: -.02em;
+  white-space: nowrap;
+  color: #444a56;
+}
+
+.llogo svg {
+  width: 2.4em;
+  height: 2.4em;
+}
+
+.ljuice {
+  position: absolute;
+  inset: 0;
+  color: #ffb71c;
+  clip-path: inset(0 100% 0 0);
+}
+
+.ljuice svg {
+  color: #ffb71c;
+}
+
+.ljuice span {
+  background:
+    radial-gradient(circle at 9px 30px, transparent 2px, rgba(255, 250, 225, .9) 3px, transparent 4px) 0 0 / 46px 40px,
+    radial-gradient(circle at 30px 12px, rgba(255, 250, 225, .8) 2px, transparent 3px) 0 0 / 46px 40px,
+    linear-gradient(#ffd23f, #e8870a);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: rise 1.6s linear infinite;
+}
+
+@keyframes rise {
+  to {
+    background-position: 0 -40px, 0 -40px, 0 0;
+  }
+}

@@ -1,0 +1,126 @@
+footer {
+  margin-top: 96px;
+  border-top: 1px solid var(--line);
+  --bg: #1c1e23;
+  background: rgba(48, 52, 62, .38);
+  backdrop-filter: blur(20px) saturate(140%);
+  -webkit-backdrop-filter: blur(20px) saturate(140%);
+}
+
+.foot {
+  padding: 48px 24px 32px;
+}
+
+.fin {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 40px 56px;
+  align-items: start;
+  max-width: 1040px;
+  margin: 0 auto;
+}
+
+.fl {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+.fl p {
+  margin: 0;
+}
+
+.fbrand {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  color: var(--fg);
+  font-size: 26px;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.fbrand svg {
+  width: 72px;
+  height: 72px;
+}
+
+.ftag {
+  opacity: .85;
+}
+
+.fdesc {
+  max-width: 44ch;
+  opacity: .75;
+  line-height: 1.6;
+}
+
+.flinks {
+  display: grid;
+  grid-template-columns: repeat(2, auto);
+  justify-items: end;
+  gap: 10px 36px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  text-align: right;
+}
+
+.flinks a {
+  padding-bottom: 3px;
+  font-weight: 600;
+  background: linear-gradient(currentColor, currentColor) 0 100% / 0 2px no-repeat;
+  transition: background-size .3s;
+}
+
+.flinks a:hover,
+.flinks a:focus-visible {
+  background-size: 100% 2px;
+}
+
+.fbot {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 18px 32px;
+  padding-top: 26px;
+  border-top: 1px solid rgba(255, 255, 255, .18);
+}
+
+.fbot p {
+  margin: 0;
+}
+
+.fcopy {
+  opacity: .75;
+  font-size: .9rem;
+}
+
+.fown {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px;
+  font-size: .85rem;
+}
+
+@media (max-width: 700px) {
+  .fin {
+    grid-template-columns: 1fr;
+  }
+
+  .flinks {
+    justify-content: start;
+    justify-items: start;
+    text-align: left;
+  }
+}
+
+.fmail a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  overflow-wrap: anywhere;
+}
