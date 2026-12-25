@@ -1,65 +1,349 @@
-<!doctype html>
-<html lang="hu">
+<!doctype html>                                                                   
+<!--
+ _   _          _                      ___         _               
+| |_| |_ ___   | |_ ___ ___ ___ _ _   |  _|___ ___| |_ ___ ___ _ _ 
+|  _|   | -_|  |   | .'| . | . | | |  |  _| .'|  _|  _| . |  _| | |
+|_| |_|_|___|  |_|_|__,|  _|  _|_  |  |_| |__,|___|_| |___|_| |_  |
+                       |_| |_| |___|                          |___|
+
+Welcome to the official page of the happy factory! :D        
+-->
+<html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>the happy factory</title>
-<style>
-@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap');
-*{box-sizing:border-box;margin:0}
-html,body{height:100%}
-body{background:#1c1c1c;color:#f0f0f0;font-family:Manrope,system-ui,sans-serif;display:grid;place-items:center;text-align:center;padding:80px 20px}
-.brand{display:flex;align-items:center;justify-content:center;gap:clamp(14px,2.5vw,30px)}
-.brand svg{width:clamp(96px,16vw,190px);aspect-ratio:1;flex:none}
-h1{font-size:clamp(34px,6.4vw,84px);font-weight:800;letter-spacing:-.035em;line-height:1;text-align:left;transform:translateY(-.06em)}
-h1 span{color:#9a9a9a}
-h2{margin-top:56px;font-size:clamp(24px,3.4vw,40px);font-weight:600;letter-spacing:-.02em}
-p{margin-top:12px;font-size:clamp(15px,1.6vw,19px);color:#a6a6a6}
-button{position:fixed;top:18px;right:18px;width:46px;height:46px;border:1px solid #555;border-radius:12px;background:#262626;color:#f0f0f0;font:800 13px Manrope,system-ui,sans-serif;cursor:pointer}
-button:hover{border-color:#aaa}
-button:focus-visible{outline:2px solid #fff;outline-offset:3px}
-@media(max-width:620px){.brand{flex-direction:column}h1{text-align:center;font-size:12vw}.brand svg{width:140px}}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Happy Factory | Welcome to the official page!</title>
+  <meta name="description" content="One home for all our YouTube Shorts channels. Something to make you smile, every day.">
+  <meta name="author" content="Katona Konstantin">
+  <link rel="icon" type="image/x-icon" href="assets/favicon.png">
+  <link rel="canonical" href="https://thehappyfactory.social/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="The Happy Factory">
+  <meta property="og:title" content="The Happy Factory">
+  <meta property="og:description" content="One home for all our YouTube Shorts channels. Something to make you smile, every day.">
+  <meta property="og:url" content="https://thehappyfactory.social/">
+  <meta property="og:image" content="https://thehappyfactory.social/assets/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="The Happy Factory logo">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://thehappyfactory.social/#org",
+      "name": "The Happy Factory",
+      "url": "https://thehappyfactory.social/",
+      "logo": "https://thehappyfactory.social/assets/og.png",
+      "description": "The Happy Factory is an umbrella brand (not a company) for a family of YouTube Shorts channels. One channel is live: Kitty Couch (funny cat clips). More are coming soon.",
+      "founder": {
+        "@type": "Person",
+        "name": "Katona Konstantin"
+      },
+      "foundingDate": "2026",
+      "email": "info@thehappyfactory.social",
+      "parentOrganization": {
+        "@type": "Organization",
+        "name": "INTER IT"
+      },
+      "brand": {
+        "@type": "Brand",
+        "name": "Kitty Couch",
+        "description": "The funniest cat clips in one place, as YouTube Shorts.",
+        "url": "https://www.youtube.com/@KittyCouchOfficial"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://thehappyfactory.social/#website",
+      "url": "https://thehappyfactory.social/",
+      "name": "The Happy Factory",
+      "inLanguage": [
+        "en",
+        "hu"
+      ],
+      "publisher": {
+        "@id": "https://thehappyfactory.social/#org"
+      }
+    }
+  ]
+}
+  </script>
+  <link rel="alternate" type="text/markdown" href="/llms.txt" title="Summary for AI models">
+  <meta name="claude:viewport-fit-sides" content="cover">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Manrope:wght@300;400;600;800&display=swap">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/background.css">
+  <link rel="stylesheet" href="css/buttons.css">
+  <link rel="stylesheet" href="css/nav.css">
+  <link rel="stylesheet" href="css/hero.css">
+  <link rel="stylesheet" href="css/conveyor.css">
+  <link rel="stylesheet" href="css/sections.css">
+  <link rel="stylesheet" href="css/juice.css">
+  <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="css/inter-it-logo.css">
+  <link rel="stylesheet" href="css/chalk.css">
+  <link rel="stylesheet" href="css/loader.css">
+  <link rel="stylesheet" href="css/reduced-motion.css">
+  <script defer src="js/shared/math.js"></script>
+  <script defer src="js/shared/canvas.js"></script>
+  <script defer src="js/shared/face.js"></script>
+  <script defer src="js/i18n/hu.js"></script>
+  <script defer src="js/i18n/language.js"></script>
+  <script defer src="js/gear-shapes.js"></script>
+  <script defer src="js/gears.js"></script>
+  <script defer src="js/navigation.js"></script>
+  <script defer src="js/stats.js"></script>
+  <script defer src="js/counter-rotation.js"></script>
+  <script defer src="js/conveyor.js"></script>
+  <script defer src="js/channel-glow.js"></script>
+  <script defer src="js/juice/shapes.js"></script>
+  <script defer src="js/juice/water.js"></script>
+  <script defer src="js/juice/particles.js"></script>
+  <script defer src="js/juice/sound.js"></script>
+  <script defer src="js/juice/smileys.js"></script>
+  <script defer src="js/juice/valve.js"></script>
+  <script defer src="js/juice/tap.js"></script>
+  <script defer src="js/juice/drain.js"></script>
+  <script defer src="js/juice/glass-tank.js"></script>
+  <script defer src="js/juice/tank.js"></script>
+  <script defer src="js/main.js"></script>
+  <script defer src="js/music.js"></script>
 </head>
 <body>
-<button type="button" id="lang"></button>
-<main>
-  <div class="brand">
-    <svg viewBox="6.5 5.5 52 52" aria-hidden="true">
-      <path d="M11 55V39l11 7v-7l11 7V35h10l4 20z" fill="#f0f0f0" stroke="#f0f0f0" stroke-width="4" stroke-linejoin="round"/>
-      <g fill="#b4b4b4"><circle cx="38" cy="30" r="3.5"/><circle cx="27" cy="21" r="7"/><circle cx="49" cy="21" r="7"/><circle cx="32" cy="13" r="7"/><circle cx="44" cy="13" r="7"/><circle cx="38" cy="18" r="11"/></g>
-      <path d="M30 18c0-3.6 5-3.6 5 0M41 18c0-3.6 5-3.6 5 0" fill="none" stroke="#1c1c1c" stroke-width="2" stroke-linecap="round"/>
-      <path d="M34.8 20.5h6.4c0 5.8-6.4 5.8-6.4 0z" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="1.6" stroke-linejoin="round"/>
-      <ellipse cx="38" cy="23.4" rx="1.9" ry="1.2" fill="#8a8a8a"/>
-    </svg>
-    <h1><span>the</span> happy <span>factory</span></h1>
+  <div class="loader" role="status" aria-label="Loading">
+    <div class="lmark" aria-hidden="true">
+      <div class="llogo">
+        <svg viewBox="6.5 5.5 52 52" aria-hidden="true">
+          <path d="M11 55V39l11 7v-7l11 7V35h10l4 20z" fill="currentColor" stroke="currentColor" stroke-width="4" stroke-linejoin="round"/>
+          <g fill="currentColor"><circle cx="38" cy="30" r="3.5"/><circle cx="27" cy="21" r="7"/><circle cx="49" cy="21" r="7"/><circle cx="32" cy="13" r="7"/><circle cx="44" cy="13" r="7"/><circle cx="38" cy="18" r="11"/></g>
+          <path d="M30 18c0-3.6 5-3.6 5 0M41 18c0-3.6 5-3.6 5 0" fill="none" stroke="var(--bg)" stroke-width="2" stroke-linecap="round"/>
+          <path d="M34.8 20.5h6.4c0 5.8-6.4 5.8-6.4 0z" fill="var(--bg)" stroke="var(--bg)" stroke-width="1.6" stroke-linejoin="round"/>
+          <ellipse cx="38" cy="23.4" rx="1.9" ry="1.2" fill="currentColor"/>
+        </svg>
+        <span>the happy factory</span>
+      </div>
+      <div class="llogo ljuice">
+        <svg viewBox="6.5 5.5 52 52" aria-hidden="true">
+          <path d="M11 55V39l11 7v-7l11 7V35h10l4 20z" fill="currentColor" stroke="currentColor" stroke-width="4" stroke-linejoin="round"/>
+          <g fill="currentColor"><circle cx="38" cy="30" r="3.5"/><circle cx="27" cy="21" r="7"/><circle cx="49" cy="21" r="7"/><circle cx="32" cy="13" r="7"/><circle cx="44" cy="13" r="7"/><circle cx="38" cy="18" r="11"/></g>
+          <path d="M30 18c0-3.6 5-3.6 5 0M41 18c0-3.6 5-3.6 5 0" fill="none" stroke="#3a2a05" stroke-width="2" stroke-linecap="round"/>
+          <path d="M34.8 20.5h6.4c0 5.8-6.4 5.8-6.4 0z" fill="#3a2a05" stroke="#3a2a05" stroke-width="1.6" stroke-linejoin="round"/>
+          <ellipse cx="38" cy="23.4" rx="1.9" ry="1.2" fill="currentColor"/>
+        </svg>
+        <span>the happy factory</span>
+      </div>
+    </div>
   </div>
-  <h2 id="big"></h2>
-  <p id="sub"></p>
-</main>
-<script>
-const TEXT={
-  hu:{big:'Valami nagy készül',sub:'Az oldal még készül.',btn:'EN',label:'Switch to English'},
-  en:{big:'Something big is coming',sub:'This page is still being built.',btn:'HU',label:'Váltás magyarra'}
-};
-let lang;
-try{lang=localStorage.getItem('hf-lang')}catch(e){}
-if(!TEXT[lang])lang=navigator.language.startsWith('hu')?'hu':'en';
-const button=document.getElementById('lang');
-function show(){
-  const t=TEXT[lang];
-  document.documentElement.lang=lang;
-  document.getElementById('big').textContent=t.big;
-  document.getElementById('sub').textContent=t.sub;
-  button.textContent=t.btn;
-  button.setAttribute('aria-label',t.label);
-}
-button.addEventListener('click',()=>{
-  lang=lang==='hu'?'en':'hu';
-  try{localStorage.setItem('hf-lang',lang)}catch(e){}
-  show();
-});
-show();
-</script>
+  <noscript><style>.loader { display: none; }</style></noscript>
+  <script src="js/loader.js"></script>
+
+  <div class="edges" aria-hidden="true"></div>
+  <div class="aura" aria-hidden="true"><i></i><i></i><i></i></div>
+
+  <div class="wrap">
+    <nav class="glass">
+      <a class="logo" href="#top" aria-label="the happy factory">
+        <svg viewBox="6.5 5.5 52 52" aria-hidden="true">
+          <path d="M11 55V39l11 7v-7l11 7V35h10l4 20z" fill="#eef1f6" stroke="#eef1f6" stroke-width="4" stroke-linejoin="round"/>
+          <g fill="#ffd23f"><circle cx="38" cy="30" r="3.5"/><circle cx="27" cy="21" r="7"/><circle cx="49" cy="21" r="7"/><circle cx="32" cy="13" r="7"/><circle cx="44" cy="13" r="7"/><circle cx="38" cy="18" r="11"/></g>
+          <path d="M30 18c0-3.6 5-3.6 5 0M41 18c0-3.6 5-3.6 5 0" fill="none" stroke="#3a2a05" stroke-width="2" stroke-linecap="round"/>
+          <path d="M34.8 20.5h6.4c0 5.8-6.4 5.8-6.4 0z" fill="#3a2a05" stroke="#3a2a05" stroke-width="1.6" stroke-linejoin="round"/>
+          <ellipse cx="38" cy="23.4" rx="1.9" ry="1.2" fill="#ff8a80"/>
+        </svg>
+        <span>the <span class="gold">happy</span> factory</span>
+      </a>
+      <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><i></i><i></i><i></i></button>
+      <div class="links" id="menu">
+        <a href="#about" data-i18n="nav.about">About</a>
+        <a href="#channels" data-i18n="nav.channels">Channels</a>
+        <a href="#smiles" data-i18n="nav.smiles">Happy Juice</a>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
+      </div>
+      <div class="tools">
+        <button type="button" id="music" aria-label="Music" aria-pressed="false" hidden>♫</button>
+        <button type="button" id="lang" aria-label="Magyar">HU</button>
+      </div>
+    </nav>
+
+    <main id="top">
+      <div class="floor">
+        <div class="hero">
+          <div>
+            <h1>
+              <span>the</span>
+              <span class="gold">happy</span>
+              <span>factory</span>
+            </h1>
+            <p data-i18n="hero.intro">One home for all our YouTube Shorts channels. Something to make you entertained, every day.</p>
+            <div class="row">
+              <a class="btn metal" href="#channels" data-i18n="hero.button">Our channels</a>
+              <div class="chalk hero-note"><svg class="arrow" viewBox="0 0 70 44" aria-hidden="true"><path d="M66 10C50 34 30 36 6 24"/><path d="M68 13C54 33 34 39 9 27"/><path d="M18 16L5 24L15 37"/></svg><span data-i18n="chalk.hero">start here!</span></div>
+            </div>
+          </div>
+          <div class="stage">
+            <div class="monitor">
+              <dl>
+              <div class="on">
+                <dt data-i18n="counter.comments">Comments</dt>
+                <dd data-stat="comments">—</dd>
+              </div>
+              <div>
+                <dt data-i18n="counter.videos">Videos online</dt>
+                <dd data-stat="videos">—</dd>
+              </div>
+              <div>
+                <dt data-i18n="counter.subscribers">Subscribers</dt>
+                <dd data-stat="subscribers">—</dd>
+              </div>
+              <div>
+                <dt data-i18n="counter.likes">Likes</dt>
+                <dd data-stat="likes">—</dd>
+              </div>
+              <div>
+                <dt data-i18n="counter.views">Views</dt>
+                <dd data-stat="views">—</dd>
+              </div>
+              </dl>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="belt">
+        <span class="side l"><i></i></span>
+        <div class="line glass">
+          <canvas id="belt" role="img" aria-label="Video panels riding a conveyor under a yellow light that turns each play button into a smiley"></canvas>
+        </div>
+        <span class="side r"><i></i></span>
+      </div>
+
+      <section id="about">
+        <p class="tag" data-i18n="about.tag">What is this?</p>
+        <div class="head">
+          <h2 data-i18n="nav.about">About</h2>
+        </div>
+        <div class="about">
+          <p class="big" data-i18n="about.slogan">One brand for all our channels, with one goal: <span class="gold">making your entertained.</span></p>
+          <p data-i18n="about.text">The Happy Factory isn’t a company, it’s an umbrella brand for a family of YouTube Shorts channels. Each channel has its own theme, all built for quick, seconds-long watches to make you happy and entertained.</p>
+        </div>
+      </section>
+
+      <section id="channels">
+        <p class="tag" data-i18n="channels.tag">Our channels</p>
+        <div class="head">
+          <h2 data-i18n="channels.title">Our <span class="gold">channels</span></h2>
+        </div>
+        <p class="lead" data-i18n="channels.lead">One channel is live, more are on the way.</p>
+
+        <article class="channel glass">
+          <a class="banner" href="https://www.youtube.com/@KittyCouchOfficial" target="_blank" rel="noopener" aria-label="Kitty Couch on YouTube">
+            <img src="https://yt3.googleusercontent.com/mae6ENjEM7EF4YTy6BfINI_7BVubb-4ieePRoJ7mIcHv6J0h8Ubt-EZCn6YEqviwMi0gK9mHLiA=w1707-fcrop64=1,00005a57ffffa5a8-k-c0xffffffff-no-nd-rj" alt="Kitty Couch banner">
+          </a>
+          <div class="stats" data-channel="https://www.youtube.com/@KittyCouchOfficial">
+          <div class="glass">
+            <b data-stat="subscribers">—</b>
+            <span data-i18n="counter.subscribers">Subscribers</span>
+          </div>
+          <div class="glass">
+            <b data-stat="comments">—</b>
+            <span data-i18n="counter.comments">Comments</span>
+          </div>
+          <div class="glass">
+            <b data-stat="likes">—</b>
+            <span data-i18n="counter.likes">Likes</span>
+          </div>
+          <div class="glass">
+            <b data-stat="views">—</b>
+            <span data-i18n="counter.views">Views</span>
+          </div>
+          </div>
+          <div class="meta">
+            <div>
+              <div class="tag" data-i18n="channels.running">Running</div>
+              <h3>Kitty Couch</h3>
+              <p data-i18n="channels.kittyCouch">The funniest cat clips in one place, at Kitty Couch Official.</p>
+            </div>
+            <div class="row">
+              <a class="btn metal" href="https://www.youtube.com/@KittyCouchOfficial/shorts" target="_blank" rel="noopener" data-i18n="channels.watch">Watch Shorts</a>
+              <a class="btn subscribe" href="https://www.youtube.com/@KittyCouchOfficial?sub_confirmation=1" target="_blank" rel="noopener" data-i18n="channels.subscribe">Subscribe</a>
+            </div>
+          </div>
+        </article>
+
+        <div class="next glass">
+          <strong data-i18n="channels.next">Next channel</strong>
+          <span data-i18n="common.comingSoon">Coming soon</span>
+        </div>
+      </section>
+
+      <section id="smiles">
+        <p class="tag" data-i18n="juice.tag">Happy juice jar</p>
+        <div class="head">
+          <h2>Happy <span class="gold">Juice</span></h2>
+        </div>
+        <p class="lead" data-i18n="juice.lead">Click the jar for a smiley. Turn the top tap to fill it, and the bottom tap to drain it.</p>
+        <div class="juice">
+          <span class="side l feed" aria-hidden="true"><i></i></span>
+          <div class="chalk smile-note"><span data-i18n="chalk.smiley">click for a smiley</span><svg class="arrow" viewBox="0 0 50 60" aria-hidden="true"><path d="M6 6C34 8 40 26 34 52"/><path d="M9 9C32 11 37 28 31 50"/><path d="M22 42L33 55L44 40"/></svg></div>
+          <div class="chalk yellow drain-note"><span data-i18n="chalk.drain">drain it here</span><svg class="arrow" viewBox="0 0 70 44" aria-hidden="true"><path d="M4 10C20 34 40 36 64 24"/><path d="M2 13C16 33 36 39 61 27"/><path d="M52 16L65 24L55 37"/></svg></div>
+          <canvas id="tank" role="img" aria-label="Smileys floating in a glass aquarium of juice"></canvas>
+          <button id="tap" type="button" aria-label="Juice tap" aria-pressed="false"></button>
+          <button id="drain" type="button" aria-label="Drain tap" aria-pressed="false"></button>
+        </div>
+      </section>
+
+      <section id="contact">
+        <p class="tag" data-i18n="contact.tag">Say hi</p>
+        <div class="head">
+          <h2><span class="gold" data-i18n="nav.contact">Contact</span></h2>
+        </div>
+        <p class="lead" data-i18n="contact.lead">Questions, ideas or collaborations? Email us or find us on YouTube.</p>
+        <div class="next glass contact">
+          <strong data-i18n="contact.youtube">Kitty Couch on YouTube</strong>
+          <a class="btn metal" href="https://www.youtube.com/@KittyCouchOfficial" target="_blank" rel="noopener" data-i18n="contact.open">Open the channel</a>
+        </div>
+        <div class="next glass contact mail">
+          <strong>Email</strong>
+          <a class="btn metal" href="mailto:info@thehappyfactory.social">info@thehappyfactory.social</a>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <footer class="foot">
+    <div class="fin">
+      <div class="fl">
+        <a class="fbrand" href="#top">
+          <svg viewBox="6.5 5.5 52 52" aria-hidden="true">
+            <path d="M11 55V39l11 7v-7l11 7V35h10l4 20z" fill="currentColor" stroke="currentColor" stroke-width="4" stroke-linejoin="round"/>
+            <g fill="currentColor"><circle cx="38" cy="30" r="3.5"/><circle cx="27" cy="21" r="7"/><circle cx="49" cy="21" r="7"/><circle cx="32" cy="13" r="7"/><circle cx="44" cy="13" r="7"/><circle cx="38" cy="18" r="11"/></g>
+            <path d="M30 18c0-3.6 5-3.6 5 0M41 18c0-3.6 5-3.6 5 0" fill="none" stroke="var(--bg)" stroke-width="2" stroke-linecap="round"/>
+            <path d="M34.8 20.5h6.4c0 5.8-6.4 5.8-6.4 0z" fill="var(--bg)" stroke="var(--bg)" stroke-width="1.6" stroke-linejoin="round"/>
+            <ellipse cx="38" cy="23.4" rx="1.9" ry="1.2" fill="currentColor"/>
+          </svg>
+          <span>the happy factory</span>
+        </a>
+        <p class="ftag">YouTube Shorts Umbrella Brand.</p>
+        <p class="fdesc" data-i18n="footer.description">A home for our channels, built to put something satisfying in your feed every day.</p>
+        <p class="fdesc" lang="en">Founded in 2026 by Katona Konstantin. Live channel: Kitty Couch (funny cat clips). More channels are coming soon.</p>
+        <p class="fmail"><span data-i18n="footer.contact">Contact:</span> <a href="mailto:info@thehappyfactory.social">info@thehappyfactory.social</a></p>
+      </div>
+      <ul class="flinks">
+        <li><a href="#about" data-i18n="nav.about">About</a></li>
+        <li><a href="#channels" data-i18n="nav.channels">Channels</a></li>
+        <li><a href="#smiles" data-i18n="nav.smiles">Happy Juice</a></li>
+        <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+      </ul>
+      <div class="fbot">
+        <p class="fown">
+          <span data-i18n="footer.partOf">The Happy Factory is part of INTER IT™</span>
+          <span class="ii" role="img" aria-label="INTER IT"><i class="iI"></i><i class="iN"></i><i class="iT"></i><i class="iE"></i><i class="iR"></i><i class="iI iB"></i><i class="iT iB"></i><b></b><s>TM</s></span>
+        </p>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>
