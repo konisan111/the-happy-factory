@@ -16,27 +16,7 @@
   animation: drift 22s ease-in-out infinite alternate;
 }
 
-.aura i:nth-child(1) {
-  top: -20vmax;
-  left: -20vmax;
-  background: #3f5c8c;
-}
-
-.aura i:nth-child(2) {
-  top: 10vh;
-  right: -25vmax;
-  background: #566074;
-  animation-delay: -8s;
-}
-
-.aura i:nth-child(3) {
-  bottom: -35vmax;
-  left: 20vw;
-  background: #3d3858;
-  animation-delay: -15s;
-}
-
-@keyframes drift {
+@keyframes drift {  
   to {
     transform: translate(8vmax, 6vmax) scale(1.15);
   }
@@ -57,7 +37,7 @@
 }
 
 .cog path {
-  fill: #4a5262;
+  fill: #555962;
   stroke: none;
 }
 
